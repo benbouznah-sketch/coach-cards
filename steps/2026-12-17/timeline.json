@@ -2073,5 +2073,7 @@
   "2357": "revert-2310",
   "2358": "revert-2310",
   "2359": "revert-2310"
- }
+ },
+ "uncovered": [],
+ "uncovered_note": "these change times have no phone trigger: the screen catches up at the next trigger; add a Time of Day trigger if the time is now permanent"
 }
