@@ -1,0 +1,38 @@
+/* COACH NOW (Cherri source). Claude, COACH-TIMING-VISUAL run, 16 Dec 2026; Lock/Home split 17 Dec 2026.
+   Lock Screen = the full day (steps/<yyyy-MM-dd>/lockscreen.png). Home Screen = the block now:
+   steps/<yyyy-MM-dd>/timeline.json "home_at": every minute HHmm -> file stem (guide-train, guide-meal-HHMM,
+   switch-HHMM or lockscreen). No key (Shabbos cut) or no file = nothing happens.
+   "at" marks the switch minutes: only then the sound and the spoken line.
+   Compile on a Mac:  cherri coach-now.cherri   (signs on a Mac).
+   Triggers are added on the phone (INSTALL-GUIDE.md). */
+#define name COACH NOW
+#define color yellow
+#define glyph bell
+
+@d = formatDate(currentDate(), "Custom", "yyyy-MM-dd")
+@t = formatDate(currentDate(), "Custom", "HHmm")
+@v = formatDate(currentDate(), "Custom", "yyyyMMddHHmm")
+
+@timeline = downloadURL("https://benbouznah-sketch.github.io/coach-cards/steps/{d}/timeline.json?v={v}")
+@homeAt = getValue(timeline, "home_at")
+@home = getValue(homeAt, "{t}")
+
+if home {
+    /* In the editor: first Set Wallpaper = Lock Screen, second = Home Screen. Show Preview OFF, Crop to Subject OFF */
+    @lock = downloadURL("https://benbouznah-sketch.github.io/coach-cards/steps/{d}/lockscreen.png?v={v}")
+    setWallpaper(lock)
+    @homeWall = downloadURL("https://benbouznah-sketch.github.io/coach-cards/steps/{d}/{home}.png?v={v}")
+    setWallpaper(homeWall)
+
+    @at = getValue(timeline, "at")
+    @stem = getValue(at, "{t}")
+    if stem beginsWith "switch" {
+        @line = downloadURL("https://benbouznah-sketch.github.io/coach-cards/steps/{d}/{stem}.txt?v={v}")
+        if line !contains "QUIET" {
+            @sound = downloadURL("https://benbouznah-sketch.github.io/coach-cards/coach-shofar-call.mp3?v={v}")
+            playSound(sound)
+            showNotification("{line}", "COACH", true)
+            speak("{line}", true)
+        }
+    }
+}
