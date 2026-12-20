@@ -1,14 +1,14 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "steps": [
   {
    "time": "06:00",
-   "step": "0600-wake-modeh-ani",
-   "wallpaper": "steps/0600-wake-modeh-ani-wallpaper.png",
-   "card": "steps/0600-wake-modeh-ani-card.png",
-   "speak": "steps/0600-wake-modeh-ani.txt",
+   "step": "0600-M1-lights-on-full-water-in",
+   "wallpaper": "steps/0600-M1-lights-on-full-water-in-wallpaper.png",
+   "card": "steps/0600-M1-lights-on-full-water-in-card.png",
+   "speak": "steps/0600-M1-lights-on-full-water-in.txt",
    "revert": null,
-   "what": "WAKE · MODEH ANI",
+   "what": "LIGHTS ON FULL. WATER IN. THE DAY STARTS NOW.",
    "where": "Home",
    "bring": "Nothing extra: the water glass by the bed"
   },
@@ -106,8 +106,19 @@
    "wallpaper": "steps/0735-learn-semicha-wallpaper.png",
    "card": "steps/0735-learn-semicha-card.png",
    "speak": "steps/0735-learn-semicha.txt",
-   "revert": "07:45",
+   "revert": null,
    "what": "HARDEST LEARNING, FRESHEST HEAD. ONE SIMAN.",
+   "where": "Shul",
+   "bring": "Shulchan Aruch Yoreh De'ah, Anki on the phone"
+  },
+  {
+   "time": "07:40",
+   "step": "0740-M2-small-fuel-no-coffee-save",
+   "wallpaper": "steps/0740-M2-small-fuel-no-coffee-save-wallpaper.png",
+   "card": "steps/0740-M2-small-fuel-no-coffee-save-card.png",
+   "speak": "steps/0740-M2-small-fuel-no-coffee-save.txt",
+   "revert": "07:50",
+   "what": "SMALL FUEL. NO COFFEE. SAVE THE HIT FOR 11:00.",
    "where": "Shul",
    "bring": "Shulchan Aruch Yoreh De'ah, Anki on the phone"
   },
@@ -157,14 +168,14 @@
   },
   {
    "time": "08:50",
-   "step": "0850-R2-morning-brief",
-   "wallpaper": "steps/0850-R2-morning-brief-wallpaper.png",
-   "card": "steps/0850-R2-morning-brief-card.png",
-   "speak": "steps/0850-R2-morning-brief.txt",
+   "step": "0850-M3-eggs-first-bread-last-build",
+   "wallpaper": "steps/0850-M3-eggs-first-bread-last-build-wallpaper.png",
+   "card": "steps/0850-M3-eggs-first-bread-last-build-card.png",
+   "speak": "steps/0850-M3-eggs-first-bread-last-build.txt",
    "revert": "09:00",
-   "what": "READ TODAY'S CALL. THEN EAT.",
+   "what": "EGGS FIRST. BREAD LAST. BUILD THE MORNING.",
    "where": "Shul",
-   "bring": ""
+   "bring": "Breakfast from the bag, creatine 5 g, the 750 mL bottle"
   },
   {
    "time": "09:10",
@@ -200,6 +211,17 @@
    "bring": "Gemara, Rambam, the 750 mL bottle"
   },
   {
+   "time": "10:55",
+   "step": "1055-M5-one-coffee-then-go-hard",
+   "wallpaper": "steps/1055-M5-one-coffee-then-go-hard-wallpaper.png",
+   "card": "steps/1055-M5-one-coffee-then-go-hard-card.png",
+   "speak": "steps/1055-M5-one-coffee-then-go-hard.txt",
+   "revert": null,
+   "what": "ONE COFFEE. THEN GO HARD.",
+   "where": "Shul",
+   "bring": "Banana or 2 dates, the 750 mL bottle"
+  },
+  {
    "time": "11:00",
    "step": "1100-learn-daf",
    "wallpaper": "steps/1100-learn-daf-wallpaper.png",
@@ -208,7 +230,7 @@
    "revert": "11:10",
    "what": "DAF YOMI. ONE MORE DAF TO THE SIYUM.",
    "where": "Shul",
-   "bring": "Gemara for the daf"
+   "bring": "Banana or 2 dates, the 750 mL bottle"
   },
   {
    "time": "11:28",
@@ -222,48 +244,37 @@
    "bring": "Phone, the call list"
   },
   {
+   "time": "11:47",
+   "step": "1147-leave-gym",
+   "wallpaper": "steps/1147-leave-gym-wallpaper.png",
+   "card": "steps/1147-leave-gym-card.png",
+   "speak": "steps/1147-leave-gym.txt",
+   "revert": null,
+   "what": "LEAVE NOW. SHUL TO GYM.",
+   "where": "Bike to Gym",
+   "bring": "Helmet, lights, lock, gym clothes, the 13:00 meal"
+  },
+  {
    "time": "11:55",
    "step": "1155-R6-session-check",
    "wallpaper": "steps/1155-R6-session-check-wallpaper.png",
    "card": "steps/1155-R6-session-check-card.png",
    "speak": "steps/1155-R6-session-check.txt",
    "revert": "12:05",
-   "what": "MOBILITY CARD (12 MIN) AND A WALK (FAST DAY).",
-   "where": "Park",
+   "what": "GYM A, LOWER + PULL.",
+   "where": "Gym",
    "bring": "Nothing extra: answer green, amber or red"
   },
   {
    "time": "12:50",
-   "step": "1250-R7-first-meal",
-   "wallpaper": "steps/1250-R7-first-meal-wallpaper.png",
-   "card": "steps/1250-R7-first-meal-card.png",
-   "speak": "steps/1250-R7-first-meal.txt",
-   "revert": null,
-   "what": "EAT THE 13:00 MEAL",
-   "where": "Park",
+   "step": "1250-M6-refuel-salad-chicken-rice",
+   "wallpaper": "steps/1250-M6-refuel-salad-chicken-rice-wallpaper.png",
+   "card": "steps/1250-M6-refuel-salad-chicken-rice-card.png",
+   "speak": "steps/1250-M6-refuel-salad-chicken-rice.txt",
+   "revert": "13:00",
+   "what": "REFUEL. SALAD, CHICKEN, RICE.",
+   "where": "Gym",
    "bring": "The 13:00 meal box, ginger shot, creatine if not taken"
-  },
-  {
-   "time": "13:00",
-   "step": "1300-calls-and-admin-rest-fast",
-   "wallpaper": "steps/1300-calls-and-admin-rest-fast-wallpaper.png",
-   "card": "steps/1300-calls-and-admin-rest-fast-card.png",
-   "speak": "steps/1300-calls-and-admin-rest-fast.txt",
-   "revert": null,
-   "what": "CALLS AND ADMIN, REST (FAST DAY)",
-   "where": "Park",
-   "bring": ""
-  },
-  {
-   "time": "13:05",
-   "step": "1305-R23-weekly-sunday-tests",
-   "wallpaper": "steps/1305-R23-weekly-sunday-tests-wallpaper.png",
-   "card": "steps/1305-R23-weekly-sunday-tests-card.png",
-   "speak": "steps/1305-R23-weekly-sunday-tests.txt",
-   "revert": null,
-   "what": "DO THE 15-MIN SELF-TESTS",
-   "where": "Park",
-   "bring": "The Sunday sheet (SELF-CARE Part 4 table)"
   },
   {
    "time": "13:15",
@@ -273,18 +284,18 @@
    "speak": "steps/1315-R8-asks.txt",
    "revert": "13:25",
    "what": "SOLDIER'S MESSAGE FIRST. THEN TWO ASKS.",
-   "where": "Park",
+   "where": "Gym",
    "bring": "Phone, the call list"
   },
   {
    "time": "13:40",
-   "step": "1340-R9-pack-and-dress",
-   "wallpaper": "steps/1340-R9-pack-and-dress-wallpaper.png",
-   "card": "steps/1340-R9-pack-and-dress-card.png",
-   "speak": "steps/1340-R9-pack-and-dress.txt",
+   "step": "1340-M7-pack-the-base-bag-real",
+   "wallpaper": "steps/1340-M7-pack-the-base-bag-real-wallpaper.png",
+   "card": "steps/1340-M7-pack-the-base-bag-real-card.png",
+   "speak": "steps/1340-M7-pack-the-base-bag-real.txt",
    "revert": "13:50",
-   "what": "DRESS FOR BASE. PACK THE TEFILLIN.",
-   "where": "Park",
+   "what": "PACK THE BASE BAG. REAL FOOD. NO SWEETS.",
+   "where": "Gym",
    "bring": "White shirt, tefillin, boxes, 1.5 L water, tuna, eggs, almonds, dates, fruit"
   },
   {
@@ -333,33 +344,22 @@
   },
   {
    "time": "16:25",
-   "step": "1625-R11-dip-nudge-1",
-   "wallpaper": "steps/1625-R11-dip-nudge-1-wallpaper.png",
-   "card": "steps/1625-R11-dip-nudge-1-card.png",
-   "speak": "steps/1625-R11-dip-nudge-1.txt",
+   "step": "1625-M8-beat-the-dip-protein-cold",
+   "wallpaper": "steps/1625-M8-beat-the-dip-protein-cold-wallpaper.png",
+   "card": "steps/1625-M8-beat-the-dip-protein-cold-card.png",
+   "speak": "steps/1625-M8-beat-the-dip-protein-cold.txt",
    "revert": "16:35",
-   "what": "EAT THE SNACK AND DO THE STAIRS",
-   "where": "As planned",
-   "bring": ""
-  },
-  {
-   "time": "16:54",
-   "step": "1654-M16-water-and-2-to-3",
-   "wallpaper": "steps/1654-M16-water-and-2-to-3-wallpaper.png",
-   "card": "steps/1654-M16-water-and-2-to-3-card.png",
-   "speak": "steps/1654-M16-water-and-2-to-3.txt",
-   "revert": "17:04",
-   "what": "WATER AND 2 TO 3 DATES FIRST",
+   "what": "BEAT THE DIP. PROTEIN, COLD JUICE, STAIRS.",
    "where": "Base",
-   "bring": "The bottle"
+   "bring": "Tuna pouch, crackers, green juice"
   },
   {
-   "time": "17:14",
-   "step": "1714-base-rounds-photo-with-permission",
-   "wallpaper": "steps/1714-base-rounds-photo-with-permission-wallpaper.png",
-   "card": "steps/1714-base-rounds-photo-with-permission-card.png",
-   "speak": "steps/1714-base-rounds-photo-with-permission.txt",
-   "revert": "17:24",
+   "time": "16:40",
+   "step": "1640-base-rounds-photo-with-permission",
+   "wallpaper": "steps/1640-base-rounds-photo-with-permission-wallpaper.png",
+   "card": "steps/1640-base-rounds-photo-with-permission-card.png",
+   "speak": "steps/1640-base-rounds-photo-with-permission.txt",
+   "revert": "16:50",
    "what": "BASE ROUNDS: PHOTO WITH PERMISSION, BOXES, ONE-ON-ONES",
    "where": "Base",
    "bring": "Phone for the photo, boxes, notebook"
@@ -377,56 +377,45 @@
   },
   {
    "time": "18:25",
-   "step": "1825-R12-dip-nudge-2",
-   "wallpaper": "steps/1825-R12-dip-nudge-2-wallpaper.png",
-   "card": "steps/1825-R12-dip-nudge-2-card.png",
-   "speak": "steps/1825-R12-dip-nudge-2.txt",
+   "step": "1825-M9-500-ml-stairs-three-thank",
+   "wallpaper": "steps/1825-M9-500-ml-stairs-three-thank-wallpaper.png",
+   "card": "steps/1825-M9-500-ml-stairs-three-thank-card.png",
+   "speak": "steps/1825-M9-500-ml-stairs-three-thank.txt",
    "revert": "18:35",
-   "what": "SEND THE 3 THANK-YOUS",
-   "where": "Base",
-   "bring": "Bottle, phone (3 thank-yous, you send)"
-  },
-  {
-   "time": "18:59",
-   "step": "1859-M9-500-ml-stairs-three-thank",
-   "wallpaper": "steps/1859-M9-500-ml-stairs-three-thank-wallpaper.png",
-   "card": "steps/1859-M9-500-ml-stairs-three-thank-card.png",
-   "speak": "steps/1859-M9-500-ml-stairs-three-thank.txt",
-   "revert": "19:09",
    "what": "500 ML. STAIRS. THREE THANK-YOUS.",
    "where": "Base",
    "bring": "Bottle, phone (3 thank-yous, you send)"
   },
   {
-   "time": "19:29",
-   "step": "1929-last-round-real-numbers-voice",
-   "wallpaper": "steps/1929-last-round-real-numbers-voice-wallpaper.png",
-   "card": "steps/1929-last-round-real-numbers-voice-card.png",
-   "speak": "steps/1929-last-round-real-numbers-voice.txt",
-   "revert": "19:39",
+   "time": "18:55",
+   "step": "1855-M11-dinner-at-19-00-at",
+   "wallpaper": "steps/1855-M11-dinner-at-19-00-at-wallpaper.png",
+   "card": "steps/1855-M11-dinner-at-19-00-at-card.png",
+   "speak": "steps/1855-M11-dinner-at-19-00-at.txt",
+   "revert": "19:05",
+   "what": "DINNER AT 19:00 AT THE BASE",
+   "where": "Base",
+   "bring": "Ice-pack bag: tuna or chicken, pita"
+  },
+  {
+   "time": "19:15",
+   "step": "1915-last-round-real-numbers-voice",
+   "wallpaper": "steps/1915-last-round-real-numbers-voice-wallpaper.png",
+   "card": "steps/1915-last-round-real-numbers-voice-card.png",
+   "speak": "steps/1915-last-round-real-numbers-voice.txt",
+   "revert": "19:25",
    "what": "LAST ROUND: REAL NUMBERS, VOICE-NOTE TOMORROW'S FIRST CALL",
    "where": "Base",
    "bring": "Notebook, phone for the voice note"
   },
   {
    "time": "20:15",
-   "step": "2015-maariv-at-the-base-minyan",
-   "wallpaper": "steps/2015-maariv-at-the-base-minyan-wallpaper.png",
-   "card": "steps/2015-maariv-at-the-base-minyan-card.png",
-   "speak": "steps/2015-maariv-at-the-base-minyan.txt",
-   "revert": null,
-   "what": "MAARIV AT THE BASE MINYAN",
-   "where": "Base",
-   "bring": "Siddur"
-  },
-  {
-   "time": "20:25",
-   "step": "2025-R14-maariv-and-ride-home",
-   "wallpaper": "steps/2025-R14-maariv-and-ride-home-wallpaper.png",
-   "card": "steps/2025-R14-maariv-and-ride-home-card.png",
-   "speak": "steps/2025-R14-maariv-and-ride-home.txt",
-   "revert": null,
-   "what": "DAVEN MAARIV, THEN RIDE HOME",
+   "step": "2015-R13-wrap-up",
+   "wallpaper": "steps/2015-R13-wrap-up-wallpaper.png",
+   "card": "steps/2015-R13-wrap-up-card.png",
+   "speak": "steps/2015-R13-wrap-up.txt",
+   "revert": "20:25",
+   "what": "WRAP UP AND RIDE HOME",
    "where": "Base",
    "bring": "Siddur"
   },
@@ -442,15 +431,37 @@
    "bring": "Phone for the voice note"
   },
   {
-   "time": "21:15",
-   "step": "2115-home-evening-tomorrow-s-bag",
-   "wallpaper": "steps/2115-home-evening-tomorrow-s-bag-wallpaper.png",
-   "card": "steps/2115-home-evening-tomorrow-s-bag-card.png",
-   "speak": "steps/2115-home-evening-tomorrow-s-bag.txt",
-   "revert": "21:25",
-   "what": "HOME EVENING: TOMORROW'S BAG AND CLOTHES, FAMILY, LEARNING",
+   "time": "20:50",
+   "step": "2050-R15-date-prep",
+   "wallpaper": "steps/2050-R15-date-prep-wallpaper.png",
+   "card": "steps/2050-R15-date-prep-card.png",
+   "speak": "steps/2050-R15-date-prep.txt",
+   "revert": null,
+   "what": "START THE DATE PREP",
    "where": "Home",
-   "bring": "Tomorrow's bag and clothes"
+   "bring": ""
+  },
+  {
+   "time": "20:55",
+   "step": "2055-R16-date-nudge",
+   "wallpaper": "steps/2055-R16-date-nudge-wallpaper.png",
+   "card": "steps/2055-R16-date-nudge-card.png",
+   "speak": "steps/2055-R16-date-nudge.txt",
+   "revert": "21:05",
+   "what": "SAY THE THANK-YOU AND ASK THE QUESTION",
+   "where": "Home",
+   "bring": "Bottle, phone (3 thank-yous, you send)"
+  },
+  {
+   "time": "21:15",
+   "step": "2115-date-with-asima-declared-protected",
+   "wallpaper": "steps/2115-date-with-asima-declared-protected-wallpaper.png",
+   "card": "steps/2115-date-with-asima-declared-protected-card.png",
+   "speak": "steps/2115-date-with-asima-declared-protected.txt",
+   "revert": "21:25",
+   "what": "DATE WITH ASIMA (DECLARED, PROTECTED)",
+   "where": "Home",
+   "bring": ""
   },
   {
    "time": "22:15",
@@ -480,10 +491,21 @@
    "wallpaper": "steps/2300-R18-screens-off-wallpaper.png",
    "card": "steps/2300-R18-screens-off-card.png",
    "speak": "steps/2300-R18-screens-off.txt",
-   "revert": "23:10",
+   "revert": null,
    "what": "SHEMA ON THE BED. SCREENS OFF.",
    "where": "Home",
    "bring": "Nothing extra"
+  },
+  {
+   "time": "23:10",
+   "step": "2310-home-evening-tomorrow-s-bag",
+   "wallpaper": "steps/2310-home-evening-tomorrow-s-bag-wallpaper.png",
+   "card": "steps/2310-home-evening-tomorrow-s-bag-card.png",
+   "speak": "steps/2310-home-evening-tomorrow-s-bag.txt",
+   "revert": "23:20",
+   "what": "HOME EVENING: TOMORROW'S BAG AND CLOTHES, FAMILY, LEARNING",
+   "where": "Home",
+   "bring": "Tomorrow's bag and clothes"
   }
  ]
 }
