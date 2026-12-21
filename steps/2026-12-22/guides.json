@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-22",
+ "how": "Home Screen: timeline.json home_at[HHmm] names the file. A step listed here shows its guide card instead of the plain RIGHT NOW card.",
+ "by_step": {
+  "_mobility": "guide-mobility",
+  "_train_start": "12:00",
+  "1155-R6-session-check": "guide-train",
+  "1945-jiu-jitsu-time-is-a": "guide-train",
+  "0600-M1-lights-on-full-water-in": "guide-meal-0600",
+  "0740-M2-small-fuel-no-coffee-save": "guide-meal-0740",
+  "0850-M3-eggs-first-bread-last-build": "guide-meal-0850",
+  "1055-M5-one-coffee-low-end-today": "guide-meal-1055",
+  "1250-M6-refuel-salad-salmon-sweet-potato": "guide-meal-1250",
+  "1845-M13-snack-60-to-75-min": "guide-meal-1845",
+  "2140-M14-dinner-after-class": "guide-meal-2140"
+ },
+ "cards": {
+  "guide-train": {
+   "kind": "training",
+   "program": "tue",
+   "title": "EASY RUN + JIU-JITSU",
+   "week": 1,
+   "moves": [
+    "MOBILITY CARD FIRST",
+    "EASY RUN",
+    "JIU-JITSU (EVENING)",
+    "SAFE ROLLING RULES"
+   ]
+  },
+  "guide-mobility": {
+   "kind": "mobility",
+   "title": "DAILY MOBILITY + HIP PREHAB",
+   "moves": [
+    "90/90 BREATHING",
+    "CAT-CAMEL",
+    "MCGILL CURL-UP",
+    "SIDE PLANK",
+    "BIRD DOG",
+    "HIP CIRCLES (CARs)",
+    "90/90 SWITCHES",
+    "SINGLE-LEG BRIDGE",
+    "COPENHAGEN, SHORT LEVER",
+    "NERVE SLIDER",
+    "SINGLE-LEG BALANCE"
+   ]
+  },
+  "guide-meal-0600": {
+   "kind": "meal",
+   "time": "06:00",
+   "meal": "M1 WAKE",
+   "kosher": "pareve",
+   "photo": "meal-water-light.jpg",
+   "swap": true
+  },
+  "guide-meal-0740": {
+   "kind": "meal",
+   "time": "07:40",
+   "meal": "M2 BEFORE SHACHARIS",
+   "kosher": "dairy",
+   "photo": "meal-warm-milk-mezonos.jpg",
+   "swap": true
+  },
+  "guide-meal-0850": {
+   "kind": "meal",
+   "time": "08:50",
+   "meal": "M3 BREAKFAST",
+   "kosher": "dairy",
+   "photo": "meal-breakfast.jpg",
+   "swap": true
+  },
+  "guide-meal-1055": {
+   "kind": "meal",
+   "time": "10:55",
+   "meal": "M5 THE ONE COFFEE",
+   "kosher": "pareve",
+   "photo": "meal-espresso-banana-dates.jpg",
+   "swap": true
+  },
+  "guide-meal-1250": {
+   "kind": "meal",
+   "time": "12:50",
+   "meal": "M6 MEAL AT 13:00",
+   "kosher": "fish",
+   "photo": "meal-lunch-salmon-sweetpotato.jpg",
+   "swap": true
+  },
+  "guide-meal-1845": {
+   "kind": "meal",
+   "time": "18:45",
+   "meal": "M13",
+   "kosher": "dairy",
+   "photo": "",
+   "swap": false
+  },
+  "guide-meal-2140": {
+   "kind": "meal",
+   "time": "21:40",
+   "meal": "M14",
+   "kosher": "dairy",
+   "photo": "",
+   "swap": false
+  }
+ }
+}
