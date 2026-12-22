@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-23",
+ "how": "Home Screen: timeline.json home_at[HHmm] names the file. A step listed here shows its guide card instead of the plain RIGHT NOW card.",
+ "by_step": {
+  "_mobility": "guide-mobility",
+  "_train_start": "12:00",
+  "1155-R6-session-check": "guide-train",
+  "0600-M1-lights-on-full-water-in": "guide-meal-0600",
+  "0740-M2-small-fuel-no-coffee-save": "guide-meal-0740",
+  "0850-M3-oats-yogurt-creatine-build-the": "guide-meal-0850",
+  "0930-M4-beet-now-it-lands-on": "guide-meal-0930",
+  "1055-M5-one-coffee-low-end-today": "guide-meal-1055",
+  "1250-M6-refuel-salad-salmon-sweet-potato": "guide-meal-1250",
+  "1340-M7-pack-the-base-bag-real": "guide-meal-1340",
+  "1625-M8-beat-the-dip-protein-cold": "guide-meal-1625",
+  "1825-M9-500-ml-stairs-three-thank": "guide-meal-1825",
+  "1855-M10-eggs-almonds-dates-no-sugar": "guide-meal-1855",
+  "2050-M12-last-feed-slow-protein-done": "guide-meal-2050"
+ },
+ "cards": {
+  "guide-train": {
+   "kind": "training",
+   "program": "wed",
+   "title": "INTERVALS",
+   "week": 1,
+   "moves": [
+    "MOBILITY CARD FIRST",
+    "WARM-UP",
+    "MAIN SET",
+    "COOL-DOWN"
+   ]
+  },
+  "guide-mobility": {
+   "kind": "mobility",
+   "title": "DAILY MOBILITY + HIP PREHAB",
+   "moves": [
+    "90/90 BREATHING",
+    "CAT-CAMEL",
+    "MCGILL CURL-UP",
+    "SIDE PLANK",
+    "BIRD DOG",
+    "HIP CIRCLES (CARs)",
+    "90/90 SWITCHES",
+    "SINGLE-LEG BRIDGE",
+    "COPENHAGEN, SHORT LEVER",
+    "NERVE SLIDER",
+    "SINGLE-LEG BALANCE"
+   ]
+  },
+  "guide-meal-0600": {
+   "kind": "meal",
+   "time": "06:00",
+   "meal": "M1 WAKE",
+   "kosher": "pareve",
+   "photo": "meal-water-light.jpg",
+   "swap": true
+  },
+  "guide-meal-0740": {
+   "kind": "meal",
+   "time": "07:40",
+   "meal": "M2 BEFORE SHACHARIS",
+   "kosher": "dairy",
+   "photo": "meal-warm-milk-mezonos.jpg",
+   "swap": true
+  },
+  "guide-meal-0850": {
+   "kind": "meal",
+   "time": "08:50",
+   "meal": "M3 BREAKFAST, WED OATS",
+   "kosher": "dairy",
+   "photo": "meal-breakfast-oats.jpg",
+   "swap": true
+  },
+  "guide-meal-0930": {
+   "kind": "meal",
+   "time": "09:30",
+   "meal": "M4 BEET DAY",
+   "kosher": "pareve",
+   "photo": "meal-beet-juice.jpg",
+   "swap": true
+  },
+  "guide-meal-1055": {
+   "kind": "meal",
+   "time": "10:55",
+   "meal": "M5 THE ONE COFFEE",
+   "kosher": "pareve",
+   "photo": "meal-espresso-banana-dates.jpg",
+   "swap": true
+  },
+  "guide-meal-1250": {
+   "kind": "meal",
+   "time": "12:50",
+   "meal": "M6 MEAL AT 13:00",
+   "kosher": "fish",
+   "photo": "meal-lunch-salmon-sweetpotato.jpg",
+   "swap": true
+  },
+  "guide-meal-1340": {
+   "kind": "meal",
+   "time": "13:40",
+   "meal": "M7 BASE BAG",
+   "kosher": "fish",
+   "photo": "meal-base-bag.jpg",
+   "swap": true
+  },
+  "guide-meal-1625": {
+   "kind": "meal",
+   "time": "16:25",
+   "meal": "M8 DIP KILLER",
+   "kosher": "fish",
+   "photo": "meal-snack-tuna-crackers.jpg",
+   "swap": true
+  },
+  "guide-meal-1825": {
+   "kind": "meal",
+   "time": "18:25",
+   "meal": "M9 WATER AND MOVE",
+   "kosher": "pareve",
+   "photo": "meal-water-stairs.jpg",
+   "swap": true
+  },
+  "guide-meal-1855": {
+   "kind": "meal",
+   "time": "18:55",
+   "meal": "M10 SNACK AT 19:00",
+   "kosher": "pareve",
+   "photo": "meal-snack-eggs-almonds-dates.jpg",
+   "swap": true
+  },
+  "guide-meal-2050": {
+   "kind": "meal",
+   "time": "20:50",
+   "meal": "M12 DINNER AT HOME",
+   "kosher": "dairy",
+   "photo": "meal-dinner-cottage-yogurt.jpg",
+   "swap": true
+  }
+ }
+}
