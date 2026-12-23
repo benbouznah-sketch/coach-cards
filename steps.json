@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "steps": [
   {
    "time": "06:00",
@@ -145,22 +145,22 @@
    "bring": "Tefillin, siddur"
   },
   {
-   "time": "08:05",
-   "step": "0805-R28-shema-backstop",
-   "wallpaper": "steps/0805-R28-shema-backstop-wallpaper.png",
-   "card": "steps/0805-R28-shema-backstop-card.png",
-   "speak": "steps/0805-R28-shema-backstop.txt",
-   "revert": "08:15",
+   "time": "08:06",
+   "step": "0806-R28-shema-backstop",
+   "wallpaper": "steps/0806-R28-shema-backstop-wallpaper.png",
+   "card": "steps/0806-R28-shema-backstop-card.png",
+   "speak": "steps/0806-R28-shema-backstop.txt",
+   "revert": "08:16",
    "what": "SHEMA NOT MARKED. 60 MINUTES LEFT.",
    "where": "Shul",
    "bring": "Tefillin"
   },
   {
-   "time": "08:45",
-   "step": "0845-R28-last-call",
-   "wallpaper": "steps/0845-R28-last-call-wallpaper.png",
-   "card": "steps/0845-R28-last-call-card.png",
-   "speak": "steps/0845-R28-last-call.txt",
+   "time": "08:46",
+   "step": "0846-R28-last-call",
+   "wallpaper": "steps/0846-R28-last-call-wallpaper.png",
+   "card": "steps/0846-R28-last-call-card.png",
+   "speak": "steps/0846-R28-last-call.txt",
    "revert": null,
    "what": "20 MINUTES. SHEMA RIGHT NOW.",
    "where": "Shul",
@@ -168,12 +168,12 @@
   },
   {
    "time": "08:50",
-   "step": "0850-M3-oats-yogurt-creatine-build-the",
-   "wallpaper": "steps/0850-M3-oats-yogurt-creatine-build-the-wallpaper.png",
-   "card": "steps/0850-M3-oats-yogurt-creatine-build-the-card.png",
-   "speak": "steps/0850-M3-oats-yogurt-creatine-build-the.txt",
+   "step": "0850-M3-eggs-first-bread-last-build",
+   "wallpaper": "steps/0850-M3-eggs-first-bread-last-build-wallpaper.png",
+   "card": "steps/0850-M3-eggs-first-bread-last-build-card.png",
+   "speak": "steps/0850-M3-eggs-first-bread-last-build.txt",
    "revert": "09:00",
-   "what": "OATS, YOGURT, CREATINE. BUILD THE MORNING.",
+   "what": "EGGS FIRST. BREAD LAST. BUILD THE MORNING.",
    "where": "Shul",
    "bring": "Breakfast from the bag, creatine 5 g, the 750 mL bottle"
   },
@@ -187,17 +187,6 @@
    "what": "RAMBAM. FLOOR ONE PEREK. TARGET THREE.",
    "where": "Shul",
    "bring": "Rambam"
-  },
-  {
-   "time": "09:30",
-   "step": "0930-M4-beet-now-it-lands-on",
-   "wallpaper": "steps/0930-M4-beet-now-it-lands-on-wallpaper.png",
-   "card": "steps/0930-M4-beet-now-it-lands-on-card.png",
-   "speak": "steps/0930-M4-beet-now-it-lands-on.txt",
-   "revert": "09:40",
-   "what": "BEET NOW. IT LANDS ON THE 12:00 INTERVALS.",
-   "where": "Shul",
-   "bring": "Beet juice in a sealed bottle"
   },
   {
    "time": "09:45",
@@ -223,12 +212,12 @@
   },
   {
    "time": "10:55",
-   "step": "1055-M5-one-coffee-low-end-today",
-   "wallpaper": "steps/1055-M5-one-coffee-low-end-today-wallpaper.png",
-   "card": "steps/1055-M5-one-coffee-low-end-today-card.png",
-   "speak": "steps/1055-M5-one-coffee-low-end-today.txt",
+   "step": "1055-M5-one-coffee-then-go-hard",
+   "wallpaper": "steps/1055-M5-one-coffee-then-go-hard-wallpaper.png",
+   "card": "steps/1055-M5-one-coffee-then-go-hard-card.png",
+   "speak": "steps/1055-M5-one-coffee-then-go-hard.txt",
    "revert": null,
-   "what": "ONE COFFEE. LOW END TODAY. THEN GO HARD.",
+   "what": "ONE COFFEE. THEN GO HARD.",
    "where": "Shul",
    "bring": "Banana or 2 dates, the 750 mL bottle"
   },
@@ -272,18 +261,18 @@
    "card": "steps/1155-R6-session-check-card.png",
    "speak": "steps/1155-R6-session-check.txt",
    "revert": "12:05",
-   "what": "INTERVALS (THE 3K TRIAL IN TEST WEEKS).",
+   "what": "GYM C, POWER + FULL BODY.",
    "where": "Gym",
    "bring": "Nothing extra: answer green, amber or red"
   },
   {
    "time": "12:50",
-   "step": "1250-M6-refuel-salad-salmon-sweet-potato",
-   "wallpaper": "steps/1250-M6-refuel-salad-salmon-sweet-potato-wallpaper.png",
-   "card": "steps/1250-M6-refuel-salad-salmon-sweet-potato-card.png",
-   "speak": "steps/1250-M6-refuel-salad-salmon-sweet-potato.txt",
+   "step": "1250-M6-refuel-salad-chicken-rice",
+   "wallpaper": "steps/1250-M6-refuel-salad-chicken-rice-wallpaper.png",
+   "card": "steps/1250-M6-refuel-salad-chicken-rice-card.png",
+   "speak": "steps/1250-M6-refuel-salad-chicken-rice.txt",
    "revert": "13:00",
-   "what": "REFUEL. SALAD, SALMON, SWEET POTATO.",
+   "what": "REFUEL. SALAD, CHICKEN, RICE.",
    "where": "Gym",
    "bring": "The 13:00 meal box, ginger shot, creatine if not taken"
   },
