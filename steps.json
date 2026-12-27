@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "steps": [
   {
    "time": "06:00",
@@ -145,22 +145,22 @@
    "bring": "Tefillin, siddur"
   },
   {
-   "time": "08:06",
-   "step": "0806-R28-shema-backstop",
-   "wallpaper": "steps/0806-R28-shema-backstop-wallpaper.png",
-   "card": "steps/0806-R28-shema-backstop-card.png",
-   "speak": "steps/0806-R28-shema-backstop.txt",
-   "revert": "08:16",
+   "time": "08:07",
+   "step": "0807-R28-shema-backstop",
+   "wallpaper": "steps/0807-R28-shema-backstop-wallpaper.png",
+   "card": "steps/0807-R28-shema-backstop-card.png",
+   "speak": "steps/0807-R28-shema-backstop.txt",
+   "revert": "08:17",
    "what": "SHEMA NOT MARKED. 60 MINUTES LEFT.",
    "where": "Shul",
    "bring": "Tefillin"
   },
   {
-   "time": "08:46",
-   "step": "0846-R28-last-call",
-   "wallpaper": "steps/0846-R28-last-call-wallpaper.png",
-   "card": "steps/0846-R28-last-call-card.png",
-   "speak": "steps/0846-R28-last-call.txt",
+   "time": "08:47",
+   "step": "0847-R28-last-call",
+   "wallpaper": "steps/0847-R28-last-call-wallpaper.png",
+   "card": "steps/0847-R28-last-call-card.png",
+   "speak": "steps/0847-R28-last-call.txt",
    "revert": null,
    "what": "20 MINUTES. SHEMA RIGHT NOW.",
    "where": "Shul",
@@ -187,6 +187,17 @@
    "what": "RAMBAM. FLOOR ONE PEREK. TARGET THREE.",
    "where": "Shul",
    "bring": "Rambam"
+  },
+  {
+   "time": "09:30",
+   "step": "0930-M4-beet-now-it-lands-on",
+   "wallpaper": "steps/0930-M4-beet-now-it-lands-on-wallpaper.png",
+   "card": "steps/0930-M4-beet-now-it-lands-on-card.png",
+   "speak": "steps/0930-M4-beet-now-it-lands-on.txt",
+   "revert": "09:40",
+   "what": "BEET NOW. IT LANDS ON THE 12:00 INTERVALS.",
+   "where": "Shul",
+   "bring": "Beet juice in a sealed bottle"
   },
   {
    "time": "09:45",
@@ -261,7 +272,7 @@
    "card": "steps/1155-R6-session-check-card.png",
    "speak": "steps/1155-R6-session-check.txt",
    "revert": "12:05",
-   "what": "GYM C, POWER + FULL BODY.",
+   "what": "GYM A, LOWER + PULL.",
    "where": "Gym",
    "bring": "Nothing extra: answer green, amber or red"
   },
@@ -321,23 +332,23 @@
    "bring": "The bottle"
   },
   {
-   "time": "15:45",
-   "step": "1545-R10-mincha",
-   "wallpaper": "steps/1545-R10-mincha-wallpaper.png",
-   "card": "steps/1545-R10-mincha-card.png",
-   "speak": "steps/1545-R10-mincha.txt",
-   "revert": "15:55",
+   "time": "15:50",
+   "step": "1550-R10-mincha",
+   "wallpaper": "steps/1550-R10-mincha-wallpaper.png",
+   "card": "steps/1550-R10-mincha-card.png",
+   "speak": "steps/1550-R10-mincha.txt",
+   "revert": "16:00",
    "what": "MINCHA NOW.",
    "where": "Base",
    "bring": "Siddur"
   },
   {
-   "time": "16:00",
-   "step": "1600-recruit-round",
-   "wallpaper": "steps/1600-recruit-round-wallpaper.png",
-   "card": "steps/1600-recruit-round-card.png",
-   "speak": "steps/1600-recruit-round.txt",
-   "revert": "16:10",
+   "time": "16:05",
+   "step": "1605-recruit-round",
+   "wallpaper": "steps/1605-recruit-round-wallpaper.png",
+   "card": "steps/1605-recruit-round-card.png",
+   "speak": "steps/1605-recruit-round.txt",
+   "revert": "16:15",
    "what": "RECRUIT ROUND",
    "where": "Base",
    "bring": "Notebook"
